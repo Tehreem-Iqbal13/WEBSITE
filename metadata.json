@@ -1,0 +1,6 @@
+{
+  "name": "AI Branding System",
+  "description": "AI-Powered Personal Branding & Client Acquisition System for Freelancers and Agency Owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
